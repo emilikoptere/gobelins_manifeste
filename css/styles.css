@@ -22,7 +22,7 @@ h1{
     color: #f8d4f9;
 
     opacity: 0.15;
-    transform: translateX(-10px);
+    /* transform: translateX(-10px); */
     transition: 0.5s;
 }
 
@@ -49,6 +49,11 @@ header{
     padding: 10px 40px;
     background: white;    
 }
+
+    header, .accueil, .screen, .screen_colonne, .end{
+        padding-left: max(80px, calc((100% - 1200px) / 2));
+        padding-right: max(80px, calc((100% - 1200px) / 2));
+    }
 
 .logo{
     height: 40px;
@@ -153,7 +158,7 @@ header{
 
     h1{
         opacity: 0.15;
-        transform: translateX(-10px);
+        /* transform: translateX(-10px); */
         transition: 0.5s;
     }
 
