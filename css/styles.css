@@ -47,13 +47,11 @@ header{
     align-items: center;
     gap: 20px;
     padding: 10px 40px;
-    background: white;    
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
-
-    header, .accueil, .screen, .screen_colonne, .end{
-        padding-left: max(80px, calc((100% - 1200px) / 2));
-        padding-right: max(80px, calc((100% - 1200px) / 2));
-    }
 
 .logo{
     height: 40px;
