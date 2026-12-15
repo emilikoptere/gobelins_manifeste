@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_3" data-name="Calque 3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 572.09 572.09">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f6f6f6;
+      }
+
+      .cls-2 {
+        stroke: #1d1d1b;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+        stroke-linejoin: bevel;
+        stroke-width: 3.87px;
+      }
+
+      .cls-3 {
+        stroke: #dd2d14;
+      }
+
+      .cls-4 {
+        fill: #473e8b;
+      }
+    </style>
+  </defs>
+  <rect class="cls-4" width="572.09" height="572.09" rx="12" ry="12"/>
+  <g>
+    <path class="cls-1" d="M8.11,225.69h555.88v108.71c0,6.62-5.38,12-12,12H20.11c-6.62,0-12-5.38-12-12v-108.71h0Z" transform="translate(-118.48 286.05) rotate(-45)"/>
+    <line class="cls-3" x1="243.37" y1="243.37" x2="297.7" y2="297.7"/>
+    <line class="cls-2" x1="135.19" y1="351.55" x2="189.52" y2="405.88"/>
+    <line class="cls-2" x1="351.55" y1="135.19" x2="405.88" y2="189.52"/>
+    <line class="cls-2" x1="187.28" y1="299.46" x2="216.78" y2="328.97"/>
+    <line class="cls-2" x1="79.1" y1="407.64" x2="108.6" y2="437.15"/>
+    <line class="cls-2" x1="295.46" y1="191.28" x2="324.96" y2="220.79"/>
+    <line class="cls-2" x1="403.64" y1="83.1" x2="433.14" y2="112.6"/>
+  </g>
+</svg>
