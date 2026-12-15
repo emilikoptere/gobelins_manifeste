@@ -27,3 +27,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
     setLanguage(defaultLang);
 });
+
+
+
+
+const mots = document.querySelectorAll('.accueil h1');
+const zone = document.querySelector('.scroll');
+
+function afficherMots() {
+    const avancement = window.scrollY / (zone.offsetHeight - window.innerHeight);
+    const actuel = Math.min(Math.floor(avancement * mots.length), mots.length - 1);
+    mots.forEach((mot, i) => {
+        mot.classList.toggle('visible', i === actuel);
+    });
+}
+
+window.addEventListener('scroll', afficherMots);
+afficherMots();

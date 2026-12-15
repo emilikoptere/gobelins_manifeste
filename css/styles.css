@@ -9,6 +9,10 @@ body{
     margin: 0;
 }
 
+.scroll{
+    height: 300vh;
+}
+
 h1{
     font-family: 'Poppins', sans-serif;
 
@@ -16,6 +20,15 @@ h1{
     line-height: 50px;
     text-transform: uppercase;
     color: #f8d4f9;
+
+    opacity: 0.15;
+    transform: translateX(-40px);
+    transition: 0.5s;
+}
+
+h1.visible{
+    opacity: 1;
+    transform: none;
 }
 
 h2{
@@ -28,6 +41,7 @@ h2{
 p{
     font-size: 20px;
 }
+
 
 header{
     display: flex;
@@ -52,13 +66,27 @@ header{
     height: 500px;
 }
 
+.icone img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.icones .icone{
+    height: auto;
+    aspect-ratio: 1;
+}
+
+
 .accueil{
     background:#372c8a;
     background: linear-gradient(72deg, rgba(55, 44, 138, 1) 0%, rgba(56, 5, 66, 1) 19%, rgba(194, 66, 149, 1) 67%, rgba(230, 240, 46, 1) 100%);
     justify-content: flex-end;
     padding-bottom: 110px;
+    position: sticky;
+    top: 0;
 
-    padding: 40px 40px 110px;
+    padding: 40px 80px 110px;
 }
 
 .end{
@@ -117,8 +145,26 @@ header{
     .accueil{
         flex-direction: row-reverse;
         padding-top: 92px;
+        position: sticky;
+        top: 0;
 
-        padding: 40px 40px 110px;
+        padding: 40px 80px 110px;
+    }
+
+
+    h1{
+        opacity: 0.15;
+        transform: translateX(-40px);
+        transition: 0.5s;
+    }
+
+    h1.visible{
+        opacity: 1;
+        transform: none;
+    }
+
+    .scroll{
+        height: 300vh;
     }
 
     .colonne{
