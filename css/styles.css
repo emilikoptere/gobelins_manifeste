@@ -1,7 +1,97 @@
+body{
+    background: #170528;
+    font-size: 16px;
+    line-height: 1.25;
+    color: #f08fe0;     
+}
+
 h1{
-    color: blue;
+    font-size: 26px;
+    line-height: 50px;
+    text-transform: uppercase;
+    color: #f8d4f9;
 }
 
 h2{
     color: rgb(255, 0, 43);
+}
+
+.icone{
+    background-color: red;
+    height: 500px;
+}
+
+.accueil{
+    background: blue;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 110px;
+}
+
+
+
+@media (min-width: 900px){
+
+    h1{
+        font-size: 109px;
+        line-height: 123px;
+    }
+
+    h2{
+        font-size: 60px;
+        line-height: 1.2;
+    }
+
+    p{
+        font-size: 42px;
+    }
+
+    .legende{
+        font-size: 24px;
+        max-width: 273px;
+    }
+
+    .accueil, .screen{
+        min-height: 100vh;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5vw;
+    }
+
+    .accueil{
+        flex-direction: row-reverse;
+        padding-top: 92px;
+    }
+
+    .colonne{
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 4vw 5vw;
+    }
+
+    .icone{
+        width: 24vw;
+        height: 24vw;
+        flex-shrink: 0; /* empêche un élément Flexbox de rétrécir 
+        ou de s'écraser quand il n'y a plus assez de place 
+        sur l'écran */
+    }
+
+    .colonne .icone{
+        align-self: center;
+    }
+
+    .icones{
+        display: flex;
+        gap: 5vw;
+    }
+
+    .icones .icone{
+        width: 22vw;
+        height: 22vw;
+    }
 }
