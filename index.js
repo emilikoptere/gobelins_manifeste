@@ -30,7 +30,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 
-
 const mots = document.querySelectorAll('.accueil h1');
 const zone = document.querySelector('.scroll');
 
