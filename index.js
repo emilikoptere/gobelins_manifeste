@@ -29,8 +29,18 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
+const iris = document.querySelector('.oeil img:nth-child(2)');
+
+document.addEventListener('mousemove', (e) => {
+    const x = (e.clientX / window.innerWidth - 0.5) * 20;
+    const y = (e.clientY / window.innerHeight - 0.5) * 7;
+
+    iris.style.transform = `translate(${x}%, ${y}%)`;
+});
+
 
 const mots = document.querySelectorAll('.accueil h1');
+const images = document.querySelectorAll('.accueil .icone img'); 
 const zone = document.querySelector('.scroll');
 
 function afficherMots() {
@@ -39,7 +49,11 @@ function afficherMots() {
     mots.forEach((mot, i) => {
         mot.classList.toggle('visible', i === actuel);
     });
+    images.forEach((img, i) => {                                
+        img.classList.toggle('visible', i === actuel);         
+    });                                                         
 }
 
 window.addEventListener('scroll', afficherMots);
 afficherMots();
+

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 167.09 157.02">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fffbb3;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #1d1d1b;
+        stroke-miterlimit: 10;
+        stroke-width: 5px;
+      }
+
+      .cls-3 {
+        fill: #7383e0;
+      }
+
+      .cls-4 {
+        fill: #ef927d;
+      }
+    </style>
+  </defs>
+  <circle class="cls-1" cx="43.32" cy="112.85" r="41.67"/>
+  <rect class="cls-3" x="86.85" y="77.75" width="80.23" height="79.05" rx="23.66" ry="23.66"/>
+  <path class="cls-4" d="M74.03,5.67l-32.73,42.62c-6.8,8.84-1.47,21.73,9.59,23.19l53.28,7.03c11.05,1.46,19.55-9.59,15.28-19.9l-20.54-49.66C94.64-1.35,80.82-3.18,74.03,5.67Z"/>
+  <path class="cls-2" d="M35.09,72.63s-9.24,2.22-16.73,8.12"/>
+  <path class="cls-2" d="M9.65,89.83s-5.09,7.48-6.37,15.29"/>
+  <path class="cls-2" d="M2.49,117.23s.79,7.64,3.82,13.22"/>
+  <path class="cls-2" d="M12.04,139.53s4.94,5.89,10.04,8.44"/>
+  <path class="cls-2" d="M32.43,152.75s7.81,2.71,13.38,1.43"/>
+  <path class="cls-2" d="M56.96,152.11s7.49-2.55,11.31-5.89"/>
+  <path class="cls-2" d="M75.44,139.05s3.83-3.66,6.37-10.67"/>
+  <path class="cls-2" d="M84.52,118.02s1.12-7.96-1.11-15.45"/>
+  <path class="cls-2" d="M78.79,91.9s-3.19-5.89-10.04-11.15"/>
+  <path class="cls-2" d="M60.47,75.65s-6.37-3.66-14.82-3.66"/>
+</svg>

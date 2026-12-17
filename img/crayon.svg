@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 283.46 283.46">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #edb0d6;
+      }
+
+      .st1 {
+        fill: #f7e88b;
+      }
+    </style>
+  </defs>
+  <rect class="st1" x="121.23" y="75.61" width="42.67" height="145.6" transform="translate(104.03 -53.74) rotate(33.06)"/>
+  <path class="st0" d="M74.12,207.23h42.67v18.39c0,4.77-3.87,8.64-8.64,8.64h-25.39c-4.77,0-8.64-3.87-8.64-8.64V207.23H74.12Z" transform="translate(135.86 -16.34) rotate(33.06)"/>
+  <polygon class="st0" points="210.62 44.04 164.46 75.67 200.39 99.05 210.62 44.04"/>
+</svg>
