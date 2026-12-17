@@ -1,38 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 251.58 173.22">
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 841.89 595.28">
   <defs>
     <style>
       .cls-1 {
-        fill: #fffbb3;
+        fill: #f18861;
       }
 
       .cls-2 {
-        fill: none;
-        stroke: #1d1d1b;
-        stroke-miterlimit: 10;
-        stroke-width: 5px;
+        fill: #5765ac;
       }
 
       .cls-3 {
-        fill: #7383e0;
-      }
-
-      .cls-4 {
-        fill: #ef927d;
+        fill: #fef5a8;
       }
     </style>
   </defs>
-  <path class="cls-2" d="M115.09,21.36s-13.58,3.26-24.59,11.93"/>
-  <path class="cls-2" d="M77.7,46.63s-7.49,11.01-9.36,22.48"/>
-  <path class="cls-2" d="M67.17,86.91s1.17,11.24,5.62,19.43"/>
-  <path class="cls-2" d="M81.22,119.69s7.25,8.66,14.75,12.41"/>
-  <path class="cls-2" d="M111.19,139.12s11.47,3.98,19.67,2.11"/>
-  <path class="cls-2" d="M147.25,138.19s11-3.75,16.62-8.67"/>
-  <path class="cls-2" d="M174.41,118.99s5.62-5.39,9.36-15.69"/>
-  <path class="cls-2" d="M187.75,88.08s1.64-11.71-1.63-22.71"/>
-  <path class="cls-2" d="M179.32,49.68s-4.68-8.67-14.75-16.39"/>
-  <path class="cls-2" d="M152.4,25.79s-9.37-5.38-21.78-5.38"/>
-  <circle class="cls-1" cx="41.67" cy="41.67" r="41.67"/>
-  <rect class="cls-3" x="86.34" y="41.15" width="80.23" height="79.05" rx="23.66" ry="23.66"/>
-  <path class="cls-4" d="M237.07,97.7h-53.74c-11.15,0-18.12,12.08-12.55,21.73l26.87,46.55c5.58,9.66,19.52,9.66,25.1,0l26.87-46.55C255.19,109.78,248.22,97.7,237.07,97.7Z"/>
+  <g>
+    <rect class="cls-2" x="277.4" y="130.3" width="346.41" height="197.92"/>
+    <polygon class="cls-1" points="623.81 328.22 623.81 378.94 277.4 378.94 226.43 420.13 277.4 328.22 623.81 328.22"/>
+  </g>
+  <circle class="cls-3" cx="339.98" cy="229.26" r="51.6"/>
+  <circle class="cls-3" cx="450.6" cy="229.26" r="51.6"/>
+  <circle class="cls-3" cx="561.22" cy="229.26" r="51.6"/>
 </svg>
